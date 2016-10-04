@@ -4,8 +4,7 @@ public Customer login(String id,String pass){
 		Customer customer=customers.get(id.toLowerCase());
 		String customerId=customer.getId();
 		String customerPW=customer.getPassword();
-		
-                if(id.equals(customerId) && pass.equals(customerPW))			
+		if(id.equals(customerId) && pass.equals(customerPW))			
 			return(customers.get(id.toLowerCase()));
 		else
 			return null;
