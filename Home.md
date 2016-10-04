@@ -29,3 +29,5 @@ public Customer login(String id,String pass){
 		Customer customer=new Customer(id,password,gender,name,email);
 		instance.addCustomer(customer);
 </code></pre>
+####이 코드는 register.jsp에서 입력 받은 데이터들을 getParameter로 받아와서 Customer 객체로 묶어서 놓은 후#### 
+####CustomerService에 addCustomer에 객체를 보내서 저자한다. #### 
