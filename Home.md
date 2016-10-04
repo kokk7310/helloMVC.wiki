@@ -15,18 +15,15 @@ public Customer login(String id,String pass){
 ----------------------------------------------------------------------------------------------
 다음은
 
-\`
+<pre><code>
 String id=request.getParameter("customerId");
-
 		String name=request.getParameter("name");
-
 		String password=request.getParameter("password");
-
 		String gender =request.getParameter("gender");
-
 		String email=request.getParameter("email");
 
 		CustomerService instance=(CustomerService) CustomerService.getInstance();
 		
 		Customer customer=new Customer(id,password,gender,name,email);
 		instance.addCustomer(customer);
+</code></pre>
