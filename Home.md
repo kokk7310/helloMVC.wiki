@@ -31,3 +31,16 @@ public Customer login(String id,String pass){
 </code></pre>
 ####이 코드는 register.jsp에서 입력 받은 데이터들을 getParameter로 받아와서 Customer 객체로 묶어서 놓은 후
 #### CustomerService에 addCustomer에 객체를 보낸다. 
+----------------------------------------------------------------------------------------------
+다음은
+<pre><code>
+private static final CustomerService instance= new CustomerService();
+	
+	private  CustomerService(){
+		customers=new HashMap<String, Customer>();		
+	}
+	
+	public static CustomerService getInstance(){
+		return instance;
+	}
+</code></pre>
