@@ -30,4 +30,3 @@ String id=request.getParameter("customerId");
 		
 		Customer customer=new Customer(id,password,gender,name,email);
 		instance.addCustomer(customer);
-\`
