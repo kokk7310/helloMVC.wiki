@@ -44,3 +44,4 @@ private static final CustomerService instance= new CustomerService();
 		return instance;
 	}
 </code></pre>
+####싱글톤 패턴이다. 인스턴스가 사용될 때에 똑같은 인스턴스를 만들어 내는 것이 아니라, 동일 인스턴스를 사용하게끔 하는 것이다.
