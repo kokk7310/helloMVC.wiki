@@ -14,7 +14,6 @@ public Customer login(String id,String pass){
 ####등록한 아이디와 비밀번호를 Map에 저장한 후 그 값을 가져와서 로그인한 정보와 같은지 비교 하는 부분이다.####
 ----------------------------------------------------------------------------------------------
 다음은
-
 <pre><code>
         String id=request.getParameter("customerId");
 		String name=request.getParameter("name");
@@ -42,3 +41,5 @@ private static final CustomerService instance= new CustomerService();
 	}
 </code></pre>
 ####싱글톤 패턴이다. 인스턴스가 사용될 때에 똑같은 인스턴스를 만들어 내는 것이 아니라, 동일 인스턴스를 사용하게끔 하는 것이다.
+
+----------------------------------------------------------------------------------------------
