@@ -16,7 +16,7 @@ public Customer login(String id,String pass){
 다음은
 
 <pre><code>
-String id=request.getParameter("customerId");
+                String id=request.getParameter("customerId");
 		String name=request.getParameter("name");
 		String password=request.getParameter("password");
 		String gender =request.getParameter("gender");
